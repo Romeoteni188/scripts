@@ -12,7 +12,7 @@
 #  - NO desinstala paquetes (excepto autoremove de huérfanos)
 #  - NO toca archivos del usuario fuera de caches conocidos
 #  - NO cambia configuración del sistema
-#
+#  - Se hizo pruebas con destros debian
 set -u
 umask 022
 
